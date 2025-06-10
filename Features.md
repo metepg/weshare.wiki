@@ -1,5 +1,3 @@
-# Features
-
 | Feature          | Implemented | Preview Recorded   |
 |------------------|-------------|--------------------|
 | Create bills     | ✅           | ✅                |
