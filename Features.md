@@ -1,4 +1,13 @@
-# Links for Readme 
+# Features
+
+| Feature          | Implemented | Preview Recorded   |
+|------------------|-------------|--------------------|
+| Create bills     | ✅           | ✅                |
+| Show added bills | ✅           | ✅                |
+| Pay debt         | ✅           | ✅                |
+| Edit bills       | ✅           | ❌                |
+| Delete bills     | ✅           | ❌                |
+| Show statistics  | ✅           | ❌                |
 
 ## Show Bills
 
